@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title">
+<title id="title">Awesome Quant Investing by Relative Investing</title>
+<defs>
+<linearGradient id="sky"><stop stop-color="#0b192a"/><stop offset="1" stop-color="#12393d"/></linearGradient>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#81f6cd" opacity=".3"/></pattern>
+</defs>
+<rect width="1200" height="250" rx="18" fill="url(#sky)"/>
+<rect x="672" width="528" height="250" fill="url(#grid)"/>
+<g fill="none" stroke-width="2"><path stroke="#efbf79" opacity="0.95" d="M655 253 C765 220 756 100 871 142 S991 30 1074 56 S1165 -30 1250 6"/>
+<path stroke="#efbf79" opacity="0.92" d="M655 249 C765 215 756 106 871 145 S991 38 1074 61 S1165 -21 1250 12"/>
+<path stroke="#efbf79" opacity="0.90" d="M655 245 C765 210 756 112 871 148 S991 46 1074 66 S1165 -12 1250 18"/>
+<path stroke="#efbf79" opacity="0.87" d="M655 241 C765 205 756 118 871 151 S991 54 1074 71 S1165 -3 1250 24"/>
+<path stroke="#efbf79" opacity="0.85" d="M655 237 C765 200 756 124 871 154 S991 62 1074 76 S1165 6 1250 30"/>
+<path stroke="#efbf79" opacity="0.82" d="M655 233 C765 195 756 130 871 157 S991 70 1074 81 S1165 15 1250 36"/>
+<path stroke="#63e6c0" opacity="0.79" d="M655 229 C765 190 756 136 871 160 S991 78 1074 86 S1165 24 1250 42"/>
+<path stroke="#63e6c0" opacity="0.77" d="M655 225 C765 185 756 142 871 163 S991 86 1074 91 S1165 33 1250 48"/>
+<path stroke="#63e6c0" opacity="0.74" d="M655 221 C765 180 756 148 871 166 S991 94 1074 96 S1165 42 1250 54"/>
+<path stroke="#63e6c0" opacity="0.72" d="M655 217 C765 175 756 154 871 169 S991 102 1074 101 S1165 51 1250 60"/>
+<path stroke="#63e6c0" opacity="0.69" d="M655 213 C765 170 756 160 871 172 S991 110 1074 106 S1165 60 1250 66"/>
+<path stroke="#63e6c0" opacity="0.66" d="M655 209 C765 165 756 166 871 175 S991 118 1074 111 S1165 69 1250 72"/>
+<path stroke="#63e6c0" opacity="0.64" d="M655 205 C765 160 756 172 871 178 S991 126 1074 116 S1165 78 1250 78"/>
+<path stroke="#63e6c0" opacity="0.61" d="M655 201 C765 155 756 178 871 181 S991 134 1074 121 S1165 87 1250 84"/>
+<path stroke="#63e6c0" opacity="0.59" d="M655 197 C765 150 756 184 871 184 S991 142 1074 126 S1165 96 1250 90"/>
+<path stroke="#63e6c0" opacity="0.56" d="M655 193 C765 145 756 190 871 187 S991 150 1074 131 S1165 105 1250 96"/>
+<path stroke="#63e6c0" opacity="0.53" d="M655 189 C765 140 756 196 871 190 S991 158 1074 136 S1165 114 1250 102"/>
+<path stroke="#63e6c0" opacity="0.51" d="M655 185 C765 135 756 202 871 193 S991 166 1074 141 S1165 123 1250 108"/>
+<path stroke="#63e6c0" opacity="0.48" d="M655 181 C765 130 756 208 871 196 S991 174 1074 146 S1165 132 1250 114"/>
+<path stroke="#63e6c0" opacity="0.46" d="M655 177 C765 125 756 214 871 199 S991 182 1074 151 S1165 141 1250 120"/>
+<path stroke="#63e6c0" opacity="0.43" d="M655 173 C765 120 756 220 871 202 S991 190 1074 156 S1165 150 1250 126"/>
+<path stroke="#63e6c0" opacity="0.40" d="M655 169 C765 115 756 226 871 205 S991 198 1074 161 S1165 159 1250 132"/>
+<path stroke="#63e6c0" opacity="0.38" d="M655 165 C765 110 756 232 871 208 S991 206 1074 166 S1165 168 1250 138"/>
+<path stroke="#63e6c0" opacity="0.35" d="M655 161 C765 105 756 238 871 211 S991 214 1074 171 S1165 177 1250 144"/></g>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<path fill="#73ebc8" d="M51 62l11-19h7L58 62zm13 0 11-19h7L71 62z"/>
+<text x="98" y="60" fill="#87f3d1" font-weight="bold" font-size="18" letter-spacing="4">RELATIVE INVESTING</text>
+<text x="48" y="139" fill="#f0faf9" font-weight="700" font-size="58" letter-spacing="-2">Awesome Quant Investing</text>
+<text x="52" y="196" fill="#c3d9df" font-size="25">A field guide to investment research tools</text>
+</g></svg>
