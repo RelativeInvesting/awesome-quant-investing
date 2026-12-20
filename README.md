@@ -8,7 +8,7 @@ This guide covers tools for comparing investments, evaluating portfolios and wor
 
 | Discover | Test | Research |
 | :---: | :---: | :---: |
-| [Benchmarks](#benchmark-comparisons) | [Backtests](#portfolio-backtests) | [Economics](#economic-history) |
+| [Benchmarks and markets](#benchmark-and-market-comparisons) | [Backtests](#portfolio-backtests) | [Economics](#economic-history) |
 | [ETF overlap](#etf-holdings-and-costs) | [Tracking](#portfolio-tracking) | [Data APIs](#market-data-and-apis) |
 | [Screeners](#stock-screens) | [Retirement](#retirement-simulations) | [Risk models](#risk-and-allocation-code) |
 | [Valuation](#filings-and-valuation) | [Factors](#factor-research) | [Trading code](#strategy-testing-code) |
@@ -17,7 +17,7 @@ This guide covers tools for comparing investments, evaluating portfolios and wor
 
 <sub>December 2026 edition · Relative Investing’s creator also builds Better Than SPY and EasyCompare. Both are included below.</sub>
 
-## Benchmark comparisons
+## Benchmark and market comparisons
 
 Relative performance measures how an investment fares against a reference such as a broad index fund, a sector fund or an existing holding. Total returns include reinvested distributions. Comparing investments over the same dates and shifting the starting month shows whether a lead depended on a particular period.
 
