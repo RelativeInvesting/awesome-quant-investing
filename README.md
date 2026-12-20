@@ -6,14 +6,14 @@
 
 Which ETFs beat your benchmark? Does a second fund actually diversify your holdings? Would your strategy still work if you started a year later? Choose a task below to see what you can do for free and when a subscription helps.
 
-| Find investments | Test a portfolio | Work with data |
-| :--- | :--- | :--- |
-| [01 · Benchmark comparisons](#benchmark-comparisons) | [05 · Portfolio backtests](#portfolio-backtests) | [09 · Economic history](#economic-history) |
-| [02 · ETF holdings and costs](#etf-holdings-and-costs) | [06 · Portfolio tracking](#portfolio-tracking) | [10 · Market data and APIs](#market-data-and-apis) |
-| [03 · Stock screens](#stock-screens) | [07 · Retirement simulations](#retirement-simulations) | [11 · Risk and allocation code](#risk-and-allocation-code) |
-| [04 · Filings and valuation](#filings-and-valuation) | [08 · Factor research](#factor-research) | [12 · Strategy testing code](#strategy-testing-code) |
+| Discover | Test | Research |
+| :---: | :---: | :---: |
+| [Benchmarks](#benchmark-comparisons) | [Backtests](#portfolio-backtests) | [Economics](#economic-history) |
+| [ETF overlap](#etf-holdings-and-costs) | [Tracking](#portfolio-tracking) | [Data APIs](#market-data-and-apis) |
+| [Screeners](#stock-screens) | [Retirement](#retirement-simulations) | [Risk models](#risk-and-allocation-code) |
+| [Valuation](#filings-and-valuation) | [Factors](#factor-research) | [Trading code](#strategy-testing-code) |
 
-**Free** covers the task described. **Freemium** has a free tier with paid upgrades. **Paid** requires payment for the main workflow, even if a trial is available. **Open** means source code is available to run yourself. Check licenses, data costs and hosting separately.
+**Free** for the task shown · **Freemium** with upgrades · **Paid** access · **Open** code you can run yourself
 
 <sub>December 2026 edition · Relative Investing’s creator also builds Better Than SPY and EasyCompare. Both are included below.</sub>
 
@@ -23,11 +23,11 @@ Which ETFs beat your benchmark? Does a second fund actually diversify your holdi
 
 | Tool | When to use it |
 | :--- | :--- |
-| [**Better Than SPY**](https://betterthanspy.com/app)<br>`Freemium` | Find US ETFs that beat a benchmark across several periods. Sort by drawdown to see how far each winner fell from its peak. Pro adds stock results and hourly updates. |
-| [**EasyCompare**](https://easycompare.io/)<br>`Freemium` | Rank a shortlist side by side across time periods. Free covers 10 tickers and five years. Pro raises those limits to 200 and 40 years where history exists. |
-| [**Total Real Returns**](https://totalrealreturns.com/)<br>`Free` | Check the difference between reinvesting dividends and losing purchasing power to inflation. Useful for a quick second opinion on a chart. |
-| [**PortfoliosLab**](https://portfolioslab.com/tools/stock-comparison)<br>`Freemium` | Compare drawdowns, volatility and correlations for a mix of stocks and funds. Check the common starting date when adding a young fund. |
-| [**Dividend Channel**](https://www.dividendchannel.com/drip-returns-calculator/)<br>`Free` | Run the same holding period with and without dividend reinvestment. The calculator shows how the final share count changes. |
+| [**Better Than SPY**](https://betterthanspy.com/app)<br><sub>![Freemium](assets/freemium.svg)</sub> | Find ETFs that beat a benchmark. Pro adds stocks and hourly updates. |
+| [**EasyCompare**](https://easycompare.io/)<br><sub>![Freemium](assets/freemium.svg)</sub> | Rank 10 tickers over 5 years free, or up to 200 over 40 years with Pro. |
+| [**Total Real Returns**](https://totalrealreturns.com/)<br><sub>![Free](assets/free.svg)</sub> | Chart growth with dividends reinvested and see how inflation changes the result. |
+| [**PortfoliosLab**](https://portfolioslab.com/tools/stock-comparison)<br><sub>![Freemium](assets/freemium.svg)</sub> | Compare drawdowns, volatility and correlations across stocks and funds. |
+| [**Dividend Channel**](https://www.dividendchannel.com/drip-returns-calculator/)<br><sub>![Free](assets/free.svg)</sub> | See how reinvesting dividends changes your ending share count. |
 
 
 ## ETF holdings and costs
@@ -36,10 +36,10 @@ Which ETFs beat your benchmark? Does a second fund actually diversify your holdi
 
 | Tool | When to use it |
 | :--- | :--- |
-| [**ETF Research Center**](https://www.etfrc.com/funds/overlap.php)<br>`Free` | Enter two US ETFs for a weight-based overlap check. A shared holding at a tiny weight contributes little to the overlap. |
-| [**etf.com**](https://www.etf.com/tools/etf-comparison)<br>`Free` | Put two ETFs side by side to compare exposures, fees and performance. Check the underlying indexes before treating them as substitutes. |
-| [**justETF**](https://www.justetf.com/en/search.html?search=ETFS)<br>`Freemium` | Screen European UCITS funds by index, replication and distribution policy. Premium adds portfolio features. |
-| [**TrackingDifferences**](https://www.trackingdifferences.com/)<br>`Free` | Compare how closely European ETFs followed their indexes over successive years. Match the benchmark and share class first. |
+| [**ETF Research Center**](https://www.etfrc.com/funds/overlap.php)<br><sub>![Free](assets/free.svg)</sub> | Measure how much two US ETFs overlap by portfolio weight. |
+| [**etf.com**](https://www.etf.com/tools/etf-comparison)<br><sub>![Free](assets/free.svg)</sub> | Compare two funds’ fees, exposures and underlying indexes. |
+| [**justETF**](https://www.justetf.com/en/search.html?search=ETFS)<br><sub>![Freemium](assets/freemium.svg)</sub> | Filter European UCITS funds by index, replication method and payout policy. |
+| [**TrackingDifferences**](https://www.trackingdifferences.com/)<br><sub>![Free](assets/free.svg)</sub> | Check how closely European ETFs tracked their indexes year by year. |
 
 
 ## Stock screens
@@ -48,12 +48,12 @@ Which ETFs beat your benchmark? Does a second fund actually diversify your holdi
 
 | Tool | When to use it |
 | :--- | :--- |
-| [**Finviz**](https://finviz.com/screener.ashx)<br>`Freemium` | Combine valuation, balance sheet and price filters, then scan the results as charts. Elite adds exports and real-time data. |
-| [**Stock Analysis**](https://stockanalysis.com/stocks/screener/)<br>`Freemium` | Build a stock screen with financial ratios and inspect the statements behind a match. Paid plans expand downloads and alerts. |
-| [**TradingView**](https://www.tradingview.com/screener/)<br>`Freemium` | Scan multiple markets for price trends and volume changes. Check exchange data fees separately from the charting plan. |
-| [**Koyfin**](https://www.koyfin.com/pricing/)<br>`Freemium` | Build a watchlist and chart peer valuations against their history. Compare plan limits on historical financials before subscribing. |
-| [**TIKR**](https://www.tikr.com/pricing)<br>`Freemium` | Start with US financial statements and estimates. Paid plans extend geographic coverage and financial history. |
-| [**Portfolio123**](https://www.portfolio123.com/)<br>`Paid` | Turn a ranking rule into a historical stock screen. Use the trial to check the data universe and rebalance rules. |
+| [**Finviz**](https://finviz.com/screener.ashx)<br><sub>![Freemium](assets/freemium.svg)</sub> | Filter by valuation, debt and price trends. Elite adds exports and live data. |
+| [**Stock Analysis**](https://stockanalysis.com/stocks/screener/)<br><sub>![Freemium](assets/freemium.svg)</sub> | Screen by financial ratios, then inspect the statements behind each match. |
+| [**TradingView**](https://www.tradingview.com/screener/)<br><sub>![Freemium](assets/freemium.svg)</sub> | Scan markets for price and volume changes. Exchange feeds can cost extra. |
+| [**Koyfin**](https://www.koyfin.com/pricing/)<br><sub>![Freemium](assets/freemium.svg)</sub> | Chart peer valuations against their history. Historical coverage varies by plan. |
+| [**TIKR**](https://www.tikr.com/pricing)<br><sub>![Freemium](assets/freemium.svg)</sub> | Research US stocks for free. Paid plans add more markets and longer histories. |
+| [**Portfolio123**](https://www.portfolio123.com/)<br><sub>![Paid](assets/paid.svg)</sub> | Backtest stock rankings with custom rebalance rules. A trial is available. |
 
 [↑ Back to the guide](#guide)
 ## Filings and valuation
@@ -62,12 +62,12 @@ Which ETFs beat your benchmark? Does a second fund actually diversify your holdi
 
 | Tool | When to use it |
 | :--- | :--- |
-| [**SEC EDGAR**](https://www.sec.gov/edgar/search/)<br>`Free` | Search full filings for a change in segment reporting, a covenant or a risk factor. Read amendments alongside the original filing. |
-| [**Quartr Mobile**](https://quartr.com/products/mobile-app)<br>`Free` | Listen to management answer analyst questions and search transcripts on a phone. The professional desktop product is separate. |
-| [**Dataroma**](https://www.dataroma.com/m/home.php)<br>`Free` | Review a selection of managers’ reported US holdings and quarterly changes. Reports arrive with a lag and omit parts of a portfolio. |
-| [**WhaleWisdom**](https://whalewisdom.com/)<br>`Freemium` | Trace institutional positions across 13F filings. Deeper history and bulk access depend on the subscription. |
-| [**Alpha Spread**](https://www.alphaspread.com/)<br>`Freemium` | Inspect valuation assumptions for a company. Try changing the growth case before relying on the displayed estimate. |
-| [**Damodaran Online**](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/data.html)<br>`Free` | Get industry margins, valuation multiples and country risk premiums for a model. Record the dataset vintage. |
+| [**SEC EDGAR**](https://www.sec.gov/edgar/search/)<br><sub>![Free](assets/free.svg)</sub> | Search filings and amendments for covenants, footnotes and segment changes. |
+| [**Quartr Mobile**](https://quartr.com/products/mobile-app)<br><sub>![Free](assets/free.svg)</sub> | Listen to earnings calls and search transcripts free on mobile. |
+| [**Dataroma**](https://www.dataroma.com/m/home.php)<br><sub>![Free](assets/free.svg)</sub> | Explore managers’ quarterly US holdings. Reports lag and show only part of each portfolio. |
+| [**WhaleWisdom**](https://whalewisdom.com/)<br><sub>![Freemium](assets/freemium.svg)</sub> | Track institutional holdings across 13F filings. Bulk access varies by plan. |
+| [**Alpha Spread**](https://www.alphaspread.com/)<br><sub>![Freemium](assets/freemium.svg)</sub> | Change growth assumptions to test a company’s estimated value. |
+| [**Damodaran Online**](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/data.html)<br><sub>![Free](assets/free.svg)</sub> | Find industry margins, valuation multiples and country risk premiums. |
 
 
 ## Portfolio backtests
@@ -76,12 +76,12 @@ Which ETFs beat your benchmark? Does a second fund actually diversify your holdi
 
 | Tool | When to use it |
 | :--- | :--- |
-| [**testfolio**](https://testfol.io/)<br>`Freemium` | Backtest allocations and tactical rules for free. [Pro](https://testfol.io/pricing/) adds saved tests, downloads and tracking. |
-| [**Portfolio Visualizer**](https://www.portfoliovisualizer.com/)<br>`Freemium` | Test up to 15 assets with limited history on the free tier. [Paid plans](https://www.portfoliovisualizer.com/pricing) expand the universe and let you save models. |
-| [**Curvo Backtest**](https://curvo.eu/backtest/en)<br>`Free` | Compare portfolios of European index funds in euros. Check where an index supplies history before a fund launched. |
-| [**Portfolio Charts**](https://portfoliocharts.com/charts/)<br>`Free` | Explore the range of outcomes across different starting years. Asset-class histories make this useful for long allocation studies. |
-| [**LazyPortfolioETF**](https://www.lazyportfolioetf.com/)<br>`Free` | Compare published model portfolios and their historical drawdowns. Start here if you need a reference allocation. |
-| [**ETFreplay**](https://www.etfreplay.com/)<br>`Paid` | Test relative strength and ETF rotation rules. Check how often the strategy trades before assuming costs are small. |
+| [**testfolio**](https://testfol.io/)<br><sub>![Freemium](assets/freemium.svg)</sub> | Backtest allocations and tactical rules. [Pro](https://testfol.io/pricing/) adds saved tests, downloads and tracking. |
+| [**Portfolio Visualizer**](https://www.portfoliovisualizer.com/)<br><sub>![Freemium](assets/freemium.svg)</sub> | Test up to 15 assets with limited free history. [Paid plans](https://www.portfoliovisualizer.com/pricing) let you save models. |
+| [**Curvo Backtest**](https://curvo.eu/backtest/en)<br><sub>![Free](assets/free.svg)</sub> | Compare European funds in euros. Check where indexes extend fund histories. |
+| [**Portfolio Charts**](https://portfoliocharts.com/charts/)<br><sub>![Free](assets/free.svg)</sub> | Explore allocation outcomes across different starting years. |
+| [**LazyPortfolioETF**](https://www.lazyportfolioetf.com/)<br><sub>![Free](assets/free.svg)</sub> | Compare model portfolios and their historical drawdowns. |
+| [**ETFreplay**](https://www.etfreplay.com/)<br><sub>![Paid](assets/paid.svg)</sub> | Test ETF rotation rules and inspect how often they trade. |
 
 
 ## Portfolio tracking
@@ -90,12 +90,12 @@ Which ETFs beat your benchmark? Does a second fund actually diversify your holdi
 
 | Tool | When to use it |
 | :--- | :--- |
-| [**Portfolio Performance**](https://github.com/portfolio-performance/portfolio)<br>`Open` | Keep a local investment ledger and inspect both time-weighted returns and your internal rate of return. Imports need reconciliation. |
-| [**Ghostfolio**](https://ghostfol.io/)<br>`Open` | Consolidate accounts and inspect allocations in a self-hosted dashboard. A managed subscription is available if you prefer to skip hosting. |
-| [**Sharesight**](https://www.sharesight.com/us/pricing/)<br>`Freemium` | Track dividends and currency effects. The free plan covers one portfolio with up to 10 holdings. |
-| [**Portseido**](https://www.portseido.com/)<br>`Freemium` | Import trades and compare performance with a benchmark. The [free plan](https://www.portseido.com/pricing/) covers 100 transactions. |
-| [**Snowball Analytics**](https://snowball-analytics.com/)<br>`Freemium` | Track distributions and estimate future dividend income. Check the assumptions for irregular payouts. |
-| [**Digrin**](https://www.digrin.com/)<br>`Freemium` | Build a dividend calendar and inspect changes in payouts. Useful when the question is income timing across several holdings. |
+| [**Portfolio Performance**](https://github.com/portfolio-performance/portfolio)<br><sub>![Open](assets/open.svg)</sub> | Track time-weighted returns and internal rates of return in a local ledger. |
+| [**Ghostfolio**](https://ghostfol.io/)<br><sub>![Open](assets/open.svg)</sub> | Combine accounts in a self-hosted dashboard or pay for managed hosting. |
+| [**Sharesight**](https://www.sharesight.com/us/pricing/)<br><sub>![Freemium](assets/freemium.svg)</sub> | Track dividends and currency effects for up to 10 holdings free. |
+| [**Portseido**](https://www.portseido.com/)<br><sub>![Freemium](assets/freemium.svg)</sub> | Compare trades against a benchmark. The [free plan](https://www.portseido.com/pricing/) covers 100 transactions. |
+| [**Snowball Analytics**](https://snowball-analytics.com/)<br><sub>![Freemium](assets/freemium.svg)</sub> | Review payouts and forecast income, including irregular dividends. |
+| [**Digrin**](https://www.digrin.com/)<br><sub>![Freemium](assets/freemium.svg)</sub> | Build a dividend calendar across holdings and track payout changes. |
 
 [↑ Back to the guide](#guide)
 ## Retirement simulations
@@ -104,11 +104,11 @@ Which ETFs beat your benchmark? Does a second fund actually diversify your holdi
 
 | Tool | When to use it |
 | :--- | :--- |
-| [**FI Calc**](https://ficalc.app/)<br>`Free` | Compare withdrawal rules across historical retirement periods. Look at the range of annual spending under flexible rules. |
-| [**cFIREsim**](https://www.cfiresim.com/)<br>`Free` | Model changes in savings, pensions or spending on specific dates. Check the retirement cohorts that depleted their balances. |
-| [**FIRECalc**](https://www.firecalc.com/)<br>`Free` | Test the same retirement budget against many historical start years. Read the worst paths alongside the summary. |
-| [**ProjectionLab**](https://projectionlab.com/)<br>`Freemium` | Map cash flows and milestones on a timeline. Try the free planning features before paying for saved scenarios. |
-| [**Boldin**](https://www.boldin.com/)<br>`Freemium` | Model a US household’s retirement income and expenses. Paid features add deeper scenario and tax analysis. |
+| [**FI Calc**](https://ficalc.app/)<br><sub>![Free](assets/free.svg)</sub> | Compare spending under different withdrawal rules and retirement dates. |
+| [**cFIREsim**](https://www.cfiresim.com/)<br><sub>![Free](assets/free.svg)</sub> | Model future pensions, savings changes and spending cuts. |
+| [**FIRECalc**](https://www.firecalc.com/)<br><sub>![Free](assets/free.svg)</sub> | Test a budget across historical retirements and inspect the worst years. |
+| [**ProjectionLab**](https://projectionlab.com/)<br><sub>![Freemium](assets/freemium.svg)</sub> | Map cash flows and milestones. Saving scenarios requires a paid plan. |
+| [**Boldin**](https://www.boldin.com/)<br><sub>![Freemium](assets/freemium.svg)</sub> | Model a US household budget. Paid plans add deeper tax analysis. |
 
 
 ## Factor research
@@ -117,11 +117,11 @@ Which ETFs beat your benchmark? Does a second fund actually diversify your holdi
 
 | Tool | When to use it |
 | :--- | :--- |
-| [**Kenneth French Data Library**](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html)<br>`Free` | Download regional factors and sorted portfolios. Use monthly factors with monthly returns and check whether the file reports percentages. |
-| [**AQR Data Sets**](https://www.aqr.com/Insights/Datasets)<br>`Free` | Revisit published research on quality, defensive investing and trend following. Each dataset follows its paper’s definitions. |
-| [**Global q**](https://global-q.org/factors.html)<br>`Free` | Test whether investment and profitability factors explain returns that looked unusual under a simpler model. |
-| [**Global Factor Data**](https://jkpfactors.com/)<br>`Free` | Compare characteristics across countries using the Jensen, Kelly and Pedersen research data. Inspect market coverage for each test. |
-| [**Open Source Asset Pricing**](https://www.openassetpricing.com/)<br>`Free` | Explore published signals and replication code. Check how a signal changes with a different construction rule. |
+| [**Kenneth French Data Library**](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html)<br><sub>![Free](assets/free.svg)</sub> | Download regional factors and portfolios sorted by characteristics. |
+| [**AQR Data Sets**](https://www.aqr.com/Insights/Datasets)<br><sub>![Free](assets/free.svg)</sub> | Revisit research on quality, defensive investing and trend following. |
+| [**Global q**](https://global-q.org/factors.html)<br><sub>![Free](assets/free.svg)</sub> | Test whether investment and profitability explain excess returns. |
+| [**Global Factor Data**](https://jkpfactors.com/)<br><sub>![Free](assets/free.svg)</sub> | Compare factor results across countries with Jensen, Kelly and Pedersen data. |
+| [**Open Source Asset Pricing**](https://www.openassetpricing.com/)<br><sub>![Free](assets/free.svg)</sub> | Reproduce published signals and vary how you construct them. |
 
 
 ## Economic history
@@ -130,11 +130,11 @@ Which ETFs beat your benchmark? Does a second fund actually diversify your holdi
 
 | Tool | When to use it |
 | :--- | :--- |
-| [**FRED**](https://fred.stlouisfed.org/)<br>`Free` | Chart rates, inflation and economic activity together. Align frequencies and transformations before exporting. |
-| [**ALFRED**](https://alfred.stlouisfed.org/)<br>`Free` | Retrieve past releases of a series as they appeared on a chosen date. Use it to keep later revisions out of a historical test. |
-| [**US Treasury**](https://home.treasury.gov/policy-issues/financing-the-government/interest-rate-statistics)<br>`Free` | Compare nominal and real yield curves by maturity. A yield series alone does not measure a bond fund’s total return. |
-| [**Bureau of Labor Statistics**](https://www.bls.gov/data/)<br>`Free` | Select CPI or employment series by geography and category. Record whether you selected seasonal adjustment. |
-| [**Cboe VIX History**](https://www.cboe.com/tradable-products/vix/vix-historical-data)<br>`Free` | Download daily volatility index observations. Use the index as a market condition when examining drawdowns. |
+| [**FRED**](https://fred.stlouisfed.org/)<br><sub>![Free](assets/free.svg)</sub> | Chart rates, inflation and economic activity at a common frequency. |
+| [**ALFRED**](https://alfred.stlouisfed.org/)<br><sub>![Free](assets/free.svg)</sub> | Retrieve the economic data investors could see on a past date. |
+| [**US Treasury**](https://home.treasury.gov/policy-issues/financing-the-government/interest-rate-statistics)<br><sub>![Free](assets/free.svg)</sub> | Compare nominal and inflation-adjusted yields across maturities. |
+| [**Bureau of Labor Statistics**](https://www.bls.gov/data/)<br><sub>![Free](assets/free.svg)</sub> | Download employment and inflation data by category and region. |
+| [**Cboe VIX History**](https://www.cboe.com/tradable-products/vix/vix-historical-data)<br><sub>![Free](assets/free.svg)</sub> | Study daily volatility index levels during market declines. |
 
 [↑ Back to the guide](#guide)
 ## Market data and APIs
@@ -143,13 +143,13 @@ Which ETFs beat your benchmark? Does a second fund actually diversify your holdi
 
 | Tool | When to use it |
 | :--- | :--- |
-| [**EODHD**](https://eodhd.com/pricing)<br>`Freemium` | Pull adjusted histories by ticker. Paid bulk access can fetch a whole exchange for one date, useful for a market-wide screen. |
-| [**Tiingo**](https://www.tiingo.com/)<br>`Freemium` | Build an end-of-day price cache. Refresh affected histories when a split or dividend changes the adjusted series. |
-| [**Massive**](https://massive.com/stocks)<br>`Freemium` | Fetch a daily US market snapshot. The grouped price bars account for splits by default. Model cash dividends separately for total returns. |
-| [**Alpha Vantage**](https://www.alphavantage.co/)<br>`Freemium` | Prototype with a free API key and small requests. Check which adjusted or intraday endpoints require premium access. |
-| [**Financial Modeling Prep**](https://site.financialmodelingprep.com/pricing-plans)<br>`Freemium` | Combine financial statements with company profiles and price series. Check the plan for historical depth and download limits. |
-| [**Norgate Data**](https://norgatedata.com/)<br>`Paid` | Research past stock universes including delistings on eligible plans. Check the Windows updater requirements before choosing a workflow. |
-| [**SEC Company Facts API**](https://www.sec.gov/edgar/sec-api-documentation)<br>`Free` | Pull standardized accounting facts from filings. Check units, fiscal periods and filing dates before combining records. |
+| [**EODHD**](https://eodhd.com/pricing)<br><sub>![Freemium](assets/freemium.svg)</sub> | Fetch adjusted prices by ticker. Paid bulk access covers an exchange by date. |
+| [**Tiingo**](https://www.tiingo.com/)<br><sub>![Freemium](assets/freemium.svg)</sub> | Cache daily prices and refresh histories after splits and dividends. |
+| [**Massive**](https://massive.com/stocks)<br><sub>![Freemium](assets/freemium.svg)</sub> | Fetch US daily bars with split adjustments. Account for cash dividends separately. |
+| [**Alpha Vantage**](https://www.alphavantage.co/)<br><sub>![Freemium](assets/freemium.svg)</sub> | Try a free API key for small requests. Check premium limits on intraday data. |
+| [**Financial Modeling Prep**](https://site.financialmodelingprep.com/pricing-plans)<br><sub>![Freemium](assets/freemium.svg)</sub> | Combine financial statements, company profiles and price histories. |
+| [**Norgate Data**](https://norgatedata.com/)<br><sub>![Paid](assets/paid.svg)</sub> | Include delisted stocks on eligible plans. The updater runs on Windows. |
+| [**SEC Company Facts API**](https://www.sec.gov/edgar/sec-api-documentation)<br><sub>![Free](assets/free.svg)</sub> | Pull filings as structured data. Match units, periods and filing dates. |
 
 
 ## Risk and allocation code
@@ -158,11 +158,11 @@ Which ETFs beat your benchmark? Does a second fund actually diversify your holdi
 
 | Tool | When to use it |
 | :--- | :--- |
-| [**QuantStats**](https://github.com/ranaroussi/quantstats)<br>`Open` | Generate a Python performance report from returns with drawdowns and benchmark comparisons. Verify the return frequency. |
-| [**PyPortfolioOpt**](https://github.com/PyPortfolio/PyPortfolioOpt)<br>`Open` | Build a constrained portfolio in Python and test how different covariance estimates affect the weights. |
-| [**Riskfolio-Lib**](https://github.com/dcajasn/Riskfolio-Lib)<br>`Open` | Compare risk budgeting and optimization across different loss measures in Python, including tail risk. |
-| [**skfolio**](https://github.com/skfolio/skfolio)<br>`Open` | Use a scikit-learn style workflow to evaluate portfolio estimators on successive out-of-sample periods. |
-| [**PerformanceAnalytics**](https://github.com/braverock/PerformanceAnalytics)<br>`Open` | Calculate downside risk, performance ratios and drawdown tables for return series in R. |
+| [**QuantStats**](https://github.com/ranaroussi/quantstats)<br><sub>![Open](assets/open.svg)</sub> | Generate Python reports with drawdowns and benchmark comparisons. |
+| [**PyPortfolioOpt**](https://github.com/PyPortfolio/PyPortfolioOpt)<br><sub>![Open](assets/open.svg)</sub> | Test how constraints and covariance estimates change portfolio weights. |
+| [**Riskfolio-Lib**](https://github.com/dcajasn/Riskfolio-Lib)<br><sub>![Open](assets/open.svg)</sub> | Compare risk budgets and optimize for different measures of loss. |
+| [**skfolio**](https://github.com/skfolio/skfolio)<br><sub>![Open](assets/open.svg)</sub> | Evaluate portfolio models on successive out-of-sample periods. |
+| [**PerformanceAnalytics**](https://github.com/braverock/PerformanceAnalytics)<br><sub>![Open](assets/open.svg)</sub> | Calculate downside risk and drawdowns in R. |
 
 
 ## Strategy testing code
@@ -171,12 +171,12 @@ Which ETFs beat your benchmark? Does a second fund actually diversify your holdi
 
 | Tool | When to use it |
 | :--- | :--- |
-| [**Backtesting.py**](https://github.com/kernc/backtesting.py)<br>`Open` | Build a compact Python test from one instrument’s price bars. Inspect individual fills before searching parameter combinations. |
-| [**vectorbt**](https://github.com/polakowo/vectorbt)<br>`Open` | Evaluate many parameter combinations with arrays in Python. Reserve a separate period to check the winning rule. |
-| [**bt**](https://github.com/pmorissette/bt)<br>`Open` | Define portfolio selection, weighting and rebalancing as reusable Python steps. Useful for allocation strategies. |
-| [**LEAN**](https://github.com/QuantConnect/Lean)<br>`Open` | Simulate orders and corporate actions in an event-driven engine using C# or Python. Data and cloud services may cost extra. |
-| [**Zipline Reloaded**](https://github.com/stefan-jansen/zipline-reloaded)<br>`Open` | Schedule trading rules against a market calendar in Python. Budget time for ingesting a consistent data bundle. |
-| [**Backtrader**](https://github.com/mementum/backtrader)<br>`Open` | Prototype order handling across several data feeds. Check compatibility with your Python version and broker before integrating. |
+| [**Backtesting.py**](https://github.com/kernc/backtesting.py)<br><sub>![Open](assets/open.svg)</sub> | Test a single instrument in Python and inspect individual fills. |
+| [**vectorbt**](https://github.com/polakowo/vectorbt)<br><sub>![Open](assets/open.svg)</sub> | Run many parameter combinations on arrays in Python. |
+| [**bt**](https://github.com/pmorissette/bt)<br><sub>![Open](assets/open.svg)</sub> | Combine reusable Python rules for selection, weighting and rebalancing. |
+| [**LEAN**](https://github.com/QuantConnect/Lean)<br><sub>![Open](assets/open.svg)</sub> | Simulate orders and corporate actions in C# or Python. Data and hosting can cost extra. |
+| [**Zipline Reloaded**](https://github.com/stefan-jansen/zipline-reloaded)<br><sub>![Open](assets/open.svg)</sub> | Schedule rules against a market calendar using a local data bundle. |
+| [**Backtrader**](https://github.com/mementum/backtrader)<br><sub>![Open](assets/open.svg)</sub> | Test order handling across several feeds. Check broker compatibility. |
 
 ## Books and free courses
 
@@ -186,26 +186,26 @@ Book titles link to Amazon US without affiliate tags. The lectures below are fre
 
 ### Investing foundations
 
-| Book and author | A question to read for |
+| Book and author | What to look for |
 | :--- | :--- |
-| [**The Little Book of Common Sense Investing**](https://www.amazon.com/dp/1119404509)<br>John C. Bogle | How large a lead does an active strategy need to overcome fees and trading costs? |
-| [**A Random Walk Down Wall Street**](https://www.amazon.com/dp/1324051132)<br>Burton G. Malkiel | What evidence would convince you that a pattern in past prices can predict future returns? |
-| [**The Psychology of Money**](https://www.amazon.com/dp/0857197681)<br>Morgan Housel | Which parts of a long-term plan might you abandon during a drawdown? |
+| [**The Little Book of Common Sense Investing**](https://www.amazon.com/dp/1119404509)<br><sub>John C. Bogle</sub> | How large a lead does an active strategy need to overcome fees and trading costs? |
+| [**A Random Walk Down Wall Street**](https://www.amazon.com/dp/1324051132)<br><sub>Burton G. Malkiel</sub> | What evidence would convince you that a pattern in past prices can predict future returns? |
+| [**The Psychology of Money**](https://www.amazon.com/dp/0857197681)<br><sub>Morgan Housel</sub> | Which parts of a long-term plan might you abandon during a drawdown? |
 
 ### Factors and portfolio research
 
-| Book and author | A question to read for |
+| Book and author | What to look for |
 | :--- | :--- |
-| [**What Works on Wall Street**](https://www.amazon.com/dp/0071625763)<br>James P. O’Shaughnessy | How does the ranking of a stock screen change when you split a long test into shorter periods? |
-| [**Quantitative Momentum**](https://www.amazon.com/dp/111923719X)<br>Wesley R. Gray and Jack R. Vogel | If two stocks gained the same amount, does the path each took tell you anything useful? |
-| [**Expected Returns**](https://www.amazon.com/dp/1119990726)<br>Antti Ilmanen | How can starting valuations and yields change what you expect from a portfolio? |
+| [**What Works on Wall Street**](https://www.amazon.com/dp/0071625763)<br><sub>James P. O’Shaughnessy</sub> | How does the ranking of a stock screen change when you split a long test into shorter periods? |
+| [**Quantitative Momentum**](https://www.amazon.com/dp/111923719X)<br><sub>Wesley R. Gray and Jack R. Vogel</sub> | If two stocks gained the same amount, does the path each took tell you anything useful? |
+| [**Expected Returns**](https://www.amazon.com/dp/1119990726)<br><sub>Antti Ilmanen</sub> | How can starting valuations and yields change what you expect from a portfolio? |
 
 ### Building and testing strategies
 
-| Book and author | A question to read for |
+| Book and author | What to look for |
 | :--- | :--- |
-| [**Quantitative Trading**](https://www.amazon.com/dp/1119800064)<br>Ernest P. Chan | What can go wrong between a promising backtest and the first live trade? |
-| [**Advances in Financial Machine Learning**](https://www.amazon.com/dp/1119482089)<br>Marcos López de Prado | How can overlapping observations leak information between training and test samples? |
+| [**Quantitative Trading**](https://www.amazon.com/dp/1119800064)<br><sub>Ernest P. Chan</sub> | What can go wrong between a promising backtest and the first live trade? |
+| [**Advances in Financial Machine Learning**](https://www.amazon.com/dp/1119482089)<br><sub>Marcos López de Prado</sub> | How can overlapping observations leak information between training and test samples? |
 
 ### Free university courses
 

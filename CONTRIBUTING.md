@@ -5,7 +5,7 @@ Open an issue or a pull request. For a correction, give the tool name, the chang
 For a new tool, tell us which investment question you answered with it. Include a direct product or documentation link, a concrete example and one limitation. If you work on the product, say so in your submission.
 
 1. Pick one section in [README.md](README.md). Explain what the new entry adds to the existing choices.
-2. Use the same two columns as its neighbors. Keep the description to two short sentences.
+2. Use the same two columns as its neighbors. Copy a nearby row, keep the access badge under the name and aim for one short sentence.
 3. Select Free, Freemium, Paid or Open using the definitions in the guide. Cite the relevant plan or documentation in your submission.
 4. Use direct links without affiliate codes. Leave out performance promises, sign-up incentives and personal portfolio information.
 
