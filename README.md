@@ -2,7 +2,7 @@
 
 <a name="guide"></a>
 
-**66 tools across 12 categories** · [Start for free](#three-free-workflows) · [How we choose](RESEARCH.md) · [Suggest a tool](CONTRIBUTING.md)
+**66 tools across 12 categories** · [8 books and 2 free courses](#books-and-free-courses) · [How we choose](RESEARCH.md) · [Suggest a tool](CONTRIBUTING.md)
 
 Which ETFs beat your benchmark? Does a second fund actually diversify your holdings? Would your strategy still work if you started a year later? Choose a task below to see what you can do for free and when a subscription helps.
 
@@ -16,14 +16,6 @@ Which ETFs beat your benchmark? Does a second fund actually diversify your holdi
 **Free** covers the task described. **Freemium** has a free tier with paid upgrades. **Paid** requires payment for the main workflow, even if a trial is available. **Open** means source code is available to run yourself. Check licenses, data costs and hosting separately.
 
 <sub>December 2026 edition · Relative Investing’s creator also builds Better Than SPY and EasyCompare. Both are included below.</sub>
-
-## Three free workflows
-
-**Find an alternative to SPY.** [Screen ETFs](https://betterthanspy.com/app) across several periods. Take three candidates into [EasyCompare](https://easycompare.io/) and give them the same start date. Look for the largest decline each experienced along the way.
-
-**Check whether QQQ adds anything to VOO.** Measure [overlap by weight](https://www.etfrc.com/funds/overlap.php). Then [backtest](https://testfol.io/) 100% VOO against 80% VOO and 20% QQQ. Change the start year and see if your conclusion holds.
-
-**Audit a backtest for hindsight.** Pick a GDP series in [FRED](https://fred.stlouisfed.org/). Retrieve the version available on your decision date in [ALFRED](https://alfred.stlouisfed.org/). Would the same rule have triggered?
 
 ## Benchmark comparisons
 
@@ -185,6 +177,40 @@ Which ETFs beat your benchmark? Does a second fund actually diversify your holdi
 | [**LEAN**](https://github.com/QuantConnect/Lean)<br>`Open` | Simulate orders and corporate actions in an event-driven engine using C# or Python. Data and cloud services may cost extra. |
 | [**Zipline Reloaded**](https://github.com/stefan-jansen/zipline-reloaded)<br>`Open` | Schedule trading rules against a market calendar in Python. Budget time for ingesting a consistent data bundle. |
 | [**Backtrader**](https://github.com/mementum/backtrader)<br>`Open` | Prototype order handling across several data feeds. Check compatibility with your Python version and broker before integrating. |
+
+## Books and free courses
+
+Start with Bogle if you’re choosing a benchmark. Try Gray and Vogel if you’re building a stock screen, or Chan if you’re ready to turn a rule into a backtest.
+
+Book titles link to Amazon US without affiliate tags. The lectures below are free.
+
+### Investing foundations
+
+| Book and author | A question to read for |
+| :--- | :--- |
+| [**The Little Book of Common Sense Investing**](https://www.amazon.com/dp/1119404509)<br>John C. Bogle | How large a lead does an active strategy need to overcome fees and trading costs? |
+| [**A Random Walk Down Wall Street**](https://www.amazon.com/dp/1324051132)<br>Burton G. Malkiel | What evidence would convince you that a pattern in past prices can predict future returns? |
+| [**The Psychology of Money**](https://www.amazon.com/dp/0857197681)<br>Morgan Housel | Which parts of a long-term plan might you abandon during a drawdown? |
+
+### Factors and portfolio research
+
+| Book and author | A question to read for |
+| :--- | :--- |
+| [**What Works on Wall Street**](https://www.amazon.com/dp/0071625763)<br>James P. O’Shaughnessy | How does the ranking of a stock screen change when you split a long test into shorter periods? |
+| [**Quantitative Momentum**](https://www.amazon.com/dp/111923719X)<br>Wesley R. Gray and Jack R. Vogel | If two stocks gained the same amount, does the path each took tell you anything useful? |
+| [**Expected Returns**](https://www.amazon.com/dp/1119990726)<br>Antti Ilmanen | How can starting valuations and yields change what you expect from a portfolio? |
+
+### Building and testing strategies
+
+| Book and author | A question to read for |
+| :--- | :--- |
+| [**Quantitative Trading**](https://www.amazon.com/dp/1119800064)<br>Ernest P. Chan | What can go wrong between a promising backtest and the first live trade? |
+| [**Advances in Financial Machine Learning**](https://www.amazon.com/dp/1119482089)<br>Marcos López de Prado | How can overlapping observations leak information between training and test samples? |
+
+### Free university courses
+
+- [**Financial Markets**](https://oyc.yale.edu/economics/econ-252) · Open Yale Courses. Robert Shiller explores how financial institutions distribute risk and how human behavior shapes markets.
+- [**Topics in Mathematics with Applications in Finance**](https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/) · MIT OpenCourseWare. Follow the mathematics behind portfolio theory, risk and derivatives pricing.
 
 [↑ Back to the guide](#guide)
 
