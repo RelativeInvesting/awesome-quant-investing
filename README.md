@@ -1,10 +1,12 @@
-![Awesome Quant Investing by Relative Investing](assets/cover.svg)
+# Awesome Quant Investing
+
+![Relative Investing research guide](assets/cover.svg)
 
 <a name="guide"></a>
 
 **66 tools across 12 categories** · [8 books and 2 free courses](#books-and-free-courses) · [How we choose](RESEARCH.md) · [Suggest a tool](CONTRIBUTING.md)
 
-This guide covers tools for comparing investments, evaluating portfolios and working with financial data. Each section introduces the method, illustrates it with a research question and describes the tools available for that work.
+A curated guide to free and paid quantitative investing tools for stock and ETF research, portfolio backtesting, factor investing and financial data APIs. Each section introduces the method, illustrates it with a research question and describes the tools available for that work.
 
 | Discover | Test | Research |
 | :---: | :---: | :---: |
@@ -81,6 +83,8 @@ Company filings document financial results and accounting policies. Earnings cal
 ## Portfolio backtests
 
 A portfolio backtest reconstructs how a set of allocation and rebalancing rules would have performed historically. Varying the start date helps reveal how much the result depends on the market conditions at entry.
+
+[Compare four free portfolio backtesting tools](free-portfolio-backtesting-tools.md) · [Download the worksheet](backtest-worksheet.csv)
 
 > **Example question**<br>How did annual rebalancing affect the worst drawdown and recovery time of a 60% stock, 40% bond portfolio across different starting years?
 
