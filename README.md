@@ -4,7 +4,7 @@
 
 <a name="guide"></a>
 
-**66 tools across 12 categories** · [8 books and 2 free courses](#books-and-free-courses) · [How we choose](RESEARCH.md) · [Suggest a tool](CONTRIBUTING.md)
+**67 tools across 12 categories** · [8 books and 2 free courses](#books-and-free-courses) · [How we choose](RESEARCH.md) · [Suggest a tool](CONTRIBUTING.md)
 
 A curated guide to free and paid quantitative investing tools for stock and ETF research, portfolio backtesting, factor investing and financial data APIs. Each section introduces the method, illustrates it with a research question and describes the tools available for that work.
 
@@ -43,6 +43,7 @@ Two funds can hold many of the same securities in very different proportions. We
 | Tool | Scope and features |
 | :--- | :--- |
 | [**ETF Research Center**](https://www.etfrc.com/funds/overlap.php)<br><sub>![Free](assets/free.svg)</sub> | ETF Research Center’s overlap report identifies shared holdings between two US ETFs and measures their overlap by portfolio weight. Small positions contribute less to the measure than large ones. |
+| [**Ploutos AI**](https://www.ploutos-ai.com/etf-overlap)<br><sub>![Free](assets/free.svg)</sub> | Ploutos AI compares two to five US ETFs at once and lists every shared stock with its weight in each fund. Holdings come from the reports funds file with the SEC, so they are older than issuers’ daily lists. European UCITS funds are not covered. |
 | [**etf.com**](https://www.etf.com/tools/etf-comparison)<br><sub>![Free](assets/free.svg)</sub> | The etf.com comparison tool displays two funds’ exposures, fees and performance side by side. The underlying indexes help explain differences between funds in the same category. |
 | [**justETF**](https://www.justetf.com/en/search.html?search=ETFS)<br><sub>![Freemium](assets/freemium.svg)</sub> | justETF covers European UCITS funds. Its screener distinguishes funds by index, replication method and distribution policy. Premium plans add portfolio analysis features. |
 | [**TrackingDifferences**](https://www.trackingdifferences.com/)<br><sub>![Free](assets/free.svg)</sub> | TrackingDifferences compares European ETFs with their underlying indexes over successive years. The annual figures help distinguish a persistent return gap from an isolated deviation. |
